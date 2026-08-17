@@ -1,0 +1,281 @@
+{
+  "main": {
+    "id": "381a403501d6f02d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b741c61372c06c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ad77c07b5d171e63",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/game dev - China Town/China Town - To Do List.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "China Town - To Do List"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7ab228d3fd768729",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ca1b88a29b0c9aa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c1790defc2e365d2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "dc204a624610bde1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "48bd695ab5b3c5fd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "0c9abc48a7357ebb",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "terminal:terminal",
+              "state": {
+                "terminal:terminal": {
+                  "cwd": "C:\\Users\\Wenmi\\Desktop\\Study Journey FAU",
+                  "focus": false,
+                  "profile": {
+                    "args": [],
+                    "environment": [],
+                    "executable": "C:\\Windows\\System32\\cmd.exe",
+                    "followTheme": true,
+                    "name": "",
+                    "platforms": {
+                      "win32": true
+                    },
+                    "pythonExecutable": "python3",
+                    "restoreHistory": false,
+                    "rightClickAction": "copyPaste",
+                    "successExitCodes": [
+                      "0",
+                      "SIGINT",
+                      "SIGTERM"
+                    ],
+                    "terminalOptions": {
+                      "documentOverride": null
+                    },
+                    "type": "integrated",
+                    "useWin32Conhost": true
+                  },
+                  "profileSourceId": "win32IntegratedDefault",
+                  "serial": null,
+                  "userTitle": ""
+                }
+              },
+              "pinned": true,
+              "icon": "terminal",
+              "title": "C:\\Windows\\System32\\conhost.exe"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "a59eddbc87b310d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "cf8a0b5d2d5a9e1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4aa07f96de50386",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Markdown 书写格式.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "74688008368fb1c0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Markdown 书写格式.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5ab923db00876197",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b46ca3be02f8ac70",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "1b14cb91ee89c008",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Markdown 书写格式.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "b1a5dee0ecdf6cd4",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "terminal:Open terminal": false,
+      "realclaudian:Open Claudian": false
+    }
+  },
+  "active": "ad77c07b5d171e63",
+  "lastOpenFiles": [
+    "README.md",
+    "LICENSE",
+    "raw/game dev - China Town/Game Project.md",
+    "Untitled 2.base",
+    "Untitled 4.base",
+    "Untitled 3.base",
+    "Untitled 1.base",
+    "raw/game dev - China Town/China Town - To Do List.md",
+    "Untitled.canvas",
+    "Untitled.base",
+    "2026-08-17.md",
+    "schema/AGENT.md",
+    "raw/FAU study/WS 2026&27/旧课件预习用/WS26&27/Praktikum/Leitfaden_Praktikumsmodul_250226.pdf",
+    "raw/FAU study/WS 2026&27/旧课件预习用/WS26&27/Praktikum/Beschaeftigungsnachweis_AG.pdf",
+    "raw/FAU study/WS 2026&27/旧课件预习用/WS26&27/Praktikum/zulassungsantrag_shi-wenmian.pdf",
+    "raw/FAU study/WS 2026&27/旧课件预习用/WS26&27/Logik/Logik.pdf",
+    "Markdown 书写格式.md",
+    "LLM 知识库/学习路径.md",
+    "LLM 知识库/LLM Wiki 首页.md",
+    "LLM 知识库/Embedding 与向量数据库.md",
+    "LLM 知识库/Agent 与工具调用.md",
+    "LLM 知识库/评估与安全.md",
+    "LLM 知识库/提示工程.md",
+    "LLM 知识库/推理与部署.md",
+    "LLM 知识库/微调与对齐.md",
+    "LLM 知识库/RAG 检索增强生成.md",
+    "LLM 知识库/LLM 基础.md",
+    "链接.md",
+    "Welcome.md",
+    "Untitled 1.canvas",
+    "Untitled 1.md"
+  ]
+}
